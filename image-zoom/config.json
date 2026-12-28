@@ -5,16 +5,16 @@
     "pt-BR": "Zoom de Imagem"
   },
   "guid": "asc.{09F4B4D4-C01C-46F2-9677-2566A9924C60}",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "offered": "Gervásio D. Bandeira Jr.",
-  "minVersion": "8.2.0",
+  "minVersion": "9.3.0",
   "baseUrl": "",
   "variations": [
     {
-      "description": "Press Space on a selected image to preview it, like Quick Look in Finder",
+      "description": "Right-click an image to preview it enlarged over the document, with zoom and panning",
       "descriptionLocale": {
-        "pt": "Pressione espaço com uma imagem selecionada para ampliá-la, como no Finder",
-        "pt-BR": "Pressione espaço com uma imagem selecionada para ampliá-la, como no Finder"
+        "pt": "Clique com o botão direito em uma imagem para vê-la ampliada sobre o documento, com zoom e arraste",
+        "pt-BR": "Clique com o botão direito em uma imagem para vê-la ampliada sobre o documento, com zoom e arraste"
       },
       "url": "index.html",
       "icons": "resources/%theme-type%(light|dark)/icon%scale%(default).%extension%(png)",
@@ -25,7 +25,7 @@
       "initDataType": "none",
       "initData": "",
       "buttons": [],
-      "events": ["onKeyDown", "onClick", "onTargetPositionChanged"],
+      "events": ["onKeyDown", "onContextMenuShow", "onContextMenuClick"],
       "store": {
         "background": {
           "light": "#F5F5F5",

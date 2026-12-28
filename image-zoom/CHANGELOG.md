@@ -1,5 +1,14 @@
 # Change Log
 
+## 1.1.0
+
+- Added **Preview image**, with its own icon, to the context menu of images in all editors.
+- Removed the `Space` shortcut for opening the preview: the editors also handle the key, typing a space into the document or overwriting the active cell. `Space` still closes the preview.
+- Fixed keyboard focus: shortcuts now work in the viewer right after it opens in the web editors.
+- Fixed the plugin not starting from the web marketplace.
+- Raised the minimum editor version to 9.3.0.
+- Resized the store icons to 120×60 (100%) up to 240×120 (200%).
+
 ## 1.0.1
 
 - Added smooth mouse wheel zooming following the system scroll direction (natural vs. standard scrolling).
