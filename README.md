@@ -5,7 +5,6 @@ Right-click an image and choose **Preview image** to see it enlarged over the do
 | Action | How |
 | --- | --- |
 | Open | Right-click an image and choose **Preview image** |
-| Open with the keyboard | `Space`, with a single image selected (Spreadsheet and Presentation editors only) |
 | Close | `Space`, `Esc`, `×`, or click outside the image |
 | Zoom | Mouse wheel, trackpad pinch, `+` / `-`, or the bottom control bar |
 | Scroll direction | Follows system preference: with natural scrolling, scrolling up zooms in; without it, scrolling up zooms out |
@@ -27,7 +26,7 @@ Symbolic links in the Desktop Editors plugins folder are ignored: copy the folde
 
 ## How it works
 
-- `image-zoom/scripts/plugin.js`: adds **Preview image** to the context menu of images, retrieves the selected image, and opens the viewer window. The `Space` shortcut is not used in the Document Editor, because there the editor itself also types a space and a plugin cannot cancel the key.
+- `image-zoom/scripts/plugin.js`: adds **Preview image** to the context menu of images, retrieves the selected image, and opens the viewer window. No keyboard shortcut opens the preview: a plugin cannot cancel the key, so the editor would also handle it.
 - `image-zoom/viewer.html` and `image-zoom/scripts/viewer.js`: transparent modal window with open/close animations, zoom, and panning.
 - `image-zoom/translations/`: Portuguese (`pt-BR`) localization; English is the default language.
 - `image-zoom/CHANGELOG.md`: version history and release notes for the ONLYOFFICE Plugin Marketplace.
